@@ -1,0 +1,8 @@
+{
+ "duration_s": 240,
+ "sent": 720,
+ "received": 720,
+ "errors": [],
+ "unauth_attempts": 24,
+ "rejected_logged": 24
+}

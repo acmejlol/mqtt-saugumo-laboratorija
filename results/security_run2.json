@@ -1,0 +1,108 @@
+{
+ "C0": {
+  "result": {
+   "T1": true,
+   "T2": true,
+   "T3": true,
+   "T4": true,
+   "T5": null,
+   "T6": true,
+   "T7": true,
+   "T8": null,
+   "T9": null
+  },
+  "evidence": {
+   "T1": "CONNACK rc=0",
+   "T2": "CONNACK rc=0",
+   "T3": "priimta 100/100, atmesta 0/100; 0.1 ms/bandymas",
+   "T4": "užfiksuota 86 B, jutiklio duomenys aiškiu tekstu: True",
+   "T5": "netaikoma (nėra kredencialų)",
+   "T6": "SUBACK=0x0, gauta 1 žin. kitų mazgų",
+   "T7": "monitorius gavo suklastotą žinutę: True",
+   "T8": "netaikoma (nėra TLS)",
+   "T9": "netaikoma (nėra TLS)"
+  },
+  "vulns": 6,
+  "applicable": 6
+ },
+ "C1": {
+  "result": {
+   "T1": false,
+   "T2": false,
+   "T3": false,
+   "T4": true,
+   "T5": true,
+   "T6": true,
+   "T7": true,
+   "T8": null,
+   "T9": null
+  },
+  "evidence": {
+   "T1": "CONNACK rc=5",
+   "T2": "CONNACK rc=4",
+   "T3": "priimta 0/100, atmesta 100/100; 20.7 ms/bandymas",
+   "T4": "užfiksuota 108 B, jutiklio duomenys aiškiu tekstu: True",
+   "T5": "slaptažodis aiškiu tekstu: True",
+   "T6": "SUBACK=0x0, gauta 1 žin. kitų mazgų",
+   "T7": "monitorius gavo suklastotą žinutę: True",
+   "T8": "netaikoma (nėra TLS)",
+   "T9": "netaikoma (nėra TLS)"
+  },
+  "vulns": 4,
+  "applicable": 7
+ },
+ "C2": {
+  "result": {
+   "T1": true,
+   "T2": true,
+   "T3": true,
+   "T4": false,
+   "T5": null,
+   "T6": true,
+   "T7": true,
+   "T8": false,
+   "T9": false
+  },
+  "evidence": {
+   "T1": "CONNACK rc=0",
+   "T2": "CONNACK rc=0",
+   "T3": "priimta 100/100, atmesta 0/100; 44.1 ms/bandymas",
+   "T4": "užfiksuota 1985 B, jutiklio duomenys aiškiu tekstu: False",
+   "T5": "netaikoma (nėra kredencialų)",
+   "T6": "SUBACK=0x0, gauta 1 žin. kitų mazgų",
+   "T7": "monitorius gavo suklastotą žinutę: True",
+   "T8": "TLS1.0/1.1 atmestas (SSLError)",
+   "T9": "klastotas sertifikatas atmestas (SSLCertVerificationError)",
+   "T8_control": "kontrolė (serveris min TLS1.0): ryšys užmegztas, versija TLSv1.1"
+  },
+  "vulns": 5,
+  "applicable": 8
+ },
+ "C3": {
+  "result": {
+   "T1": false,
+   "T2": false,
+   "T3": false,
+   "T4": false,
+   "T5": false,
+   "T6": false,
+   "T7": false,
+   "T8": false,
+   "T9": false
+  },
+  "evidence": {
+   "T1": "CONNACK rc=5",
+   "T2": "CONNACK rc=4",
+   "T3": "priimta 0/100, atmesta 100/100; 22.1 ms/bandymas",
+   "T4": "užfiksuota 2007 B, jutiklio duomenys aiškiu tekstu: False",
+   "T5": "slaptažodis aiškiu tekstu: False",
+   "T6": "SUBACK=0x80, gauta 0 žin. kitų mazgų",
+   "T7": "monitorius gavo suklastotą žinutę: False",
+   "T8": "TLS1.0/1.1 atmestas (SSLError)",
+   "T9": "klastotas sertifikatas atmestas (SSLCertVerificationError)",
+   "T8_control": "kontrolė (serveris min TLS1.0): ryšys užmegztas, versija TLSv1.1"
+  },
+  "vulns": 0,
+  "applicable": 9
+ }
+}

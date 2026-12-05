@@ -1,0 +1,22 @@
+{
+ "FR3": {
+  "attempts": 20,
+  "rejected_logged": 20,
+  "accepted_logged": 1,
+  "fields_ok": true,
+  "sample": {
+   "event": "connect",
+   "ip": "127.0.0.1",
+   "client_id": "x0",
+   "user": "sensor1",
+   "result": "rejected_bad_credentials",
+   "tls": "TLSv1.3",
+   "ts": "2026-12-04T23:27:22.443"
+  }
+ },
+ "NFR3": {
+  "code_unchanged": true,
+  "new_ca_result": 0,
+  "old_ca_result": "SSLCertVerificationError"
+ }
+}
