@@ -13,6 +13,6 @@ Komponentai: `mqttlab.py` (brokeris, klientas, Tap, PKI), `common.py` (konfigūr
     python3 make_figs.py && python3 make_arch.py
 
 Tik loopback (127.0.0.1), tik savo kontroliuojama aplinka. Sertifikatai ir slaptažodžiai - laboratoriniai.
-Nuoroda į saugyklą: [ĮRAŠYTI GitHub URL]
+Nuoroda į saugyklą: [https://github.com/acmejlol/mqtt-saugumo-laboratorija]
 
 Licencija: MIT (failas LICENSE).
